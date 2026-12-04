@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420" role="img" aria-label="aditya.py — profile as code">
+<defs>
+  <linearGradient id="border" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+  <filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity=".45"/></filter>
+  <style>
+    text { font: 500 15px 'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Liberation Mono',monospace; white-space: pre; }
+    .ln { fill: #475569; }
+    .cur { animation: b 1s steps(1) infinite; } @keyframes b { 50% { opacity: 0 } }
+  </style>
+</defs>
+<rect x="10" y="10" width="840" height="390" rx="14" fill="#0b1020" filter="url(#sh)"/>
+<rect x="10" y="10" width="840" height="390" rx="14" fill="none" stroke="url(#border)" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M10 24a14 14 0 0 1 14-14h812a14 14 0 0 1 14 14v26H10z" fill="#151c30"/>
+<circle cx="36" cy="32" r="6.5" fill="#ff5f57"/><circle cx="58" cy="32" r="6.5" fill="#febc2e"/><circle cx="80" cy="32" r="6.5" fill="#28c840"/>
+<text x="430.0" y="37" text-anchor="middle" fill="#94a3b8" style="font-size:13px">~/AD1tyaR0j/aditya.py</text>
+
+<text class="ln" x="34" y="92" text-anchor="end" dx="12">1</text>
+<clipPath id="c0"><rect x="56" y="74" height="27" width="0"><animate attributeName="width" values="0;0;214;214;0" keyTimes="0;0.0375;0.0922;0.94;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="56" y="92" clip-path="url(#c0)"><tspan fill="#c084fc">class </tspan><tspan fill="#67e8f9">Aditya</tspan><tspan fill="#e2e8f0">(</tspan><tspan fill="#fbbf24">Engineer</tspan><tspan fill="#e2e8f0">):</tspan></text>
+<text class="ln" x="34" y="119" text-anchor="end" dx="12">2</text>
+<clipPath id="c1"><rect x="56" y="101" height="27" width="0"><animate attributeName="width" values="0;0;386;386;0" keyTimes="0;0.1000;0.1562;0.94;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="56" y="119" clip-path="url(#c1)"><tspan fill="#e2e8f0">    role      </tspan><tspan fill="#fda4af">= </tspan><tspan fill="#86efac">&quot;SDE-1 · Backend Engineer&quot;</tspan></text>
+<text class="ln" x="34" y="146" text-anchor="end" dx="12">3</text>
+<clipPath id="c2"><rect x="56" y="128" height="27" width="0"><animate attributeName="width" values="0;0;449;449;0" keyTimes="0;0.1625;0.2188;0.94;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="56" y="146" clip-path="url(#c2)"><tspan fill="#e2e8f0">    focus     </tspan><tspan fill="#fda4af">= </tspan><tspan fill="#e2e8f0">[</tspan><tspan fill="#86efac">&quot;Agentic AI&quot;</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#86efac">&quot;RAG&quot;</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#86efac">&quot;AI Infra&quot;</tspan><tspan fill="#e2e8f0">]</tspan></text>
+<text class="ln" x="34" y="173" text-anchor="end" dx="12">4</text>
+<clipPath id="c3"><rect x="56" y="155" height="27" width="0"><animate attributeName="width" values="0;0;558;558;0" keyTimes="0;0.2250;0.2812;0.94;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="56" y="173" clip-path="url(#c3)"><tspan fill="#e2e8f0">    exploring </tspan><tspan fill="#fda4af">= </tspan><tspan fill="#e2e8f0">[</tspan><tspan fill="#86efac">&quot;Agent orchestration&quot;</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#86efac">&quot;LLM evals&quot;</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#86efac">&quot;AIOps&quot;</tspan><tspan fill="#e2e8f0">]</tspan></text>
+<text class="ln" x="34" y="200" text-anchor="end" dx="12">5</text>
+<clipPath id="c4"><rect x="56" y="182" height="27" width="0"><animate attributeName="width" values="0;0;477;477;0" keyTimes="0;0.2875;0.3438;0.94;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="56" y="200" clip-path="url(#c4)"><tspan fill="#e2e8f0">    languages </tspan><tspan fill="#fda4af">= </tspan><tspan fill="#e2e8f0">[</tspan><tspan fill="#86efac">&quot;Python&quot;</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#86efac">&quot;C++&quot;</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#86efac">&quot;C&quot;</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#86efac">&quot;JavaScript&quot;</tspan><tspan fill="#e2e8f0">]</tspan></text>
+<text class="ln" x="34" y="227" text-anchor="end" dx="12">6</text>
+<clipPath id="c5"><rect x="56" y="209" height="27" width="0"><animate attributeName="width" values="0;0;504;504;0" keyTimes="0;0.3500;0.4062;0.94;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="56" y="227" clip-path="url(#c5)"><tspan fill="#e2e8f0">    mantra    </tspan><tspan fill="#fda4af">= </tspan><tspan fill="#86efac">&quot;build -&gt; deploy -&gt; monitor -&gt; improve&quot;</tspan></text>
+<text class="ln" x="34" y="254" text-anchor="end" dx="12">7</text>
+<text class="ln" x="34" y="281" text-anchor="end" dx="12">8</text>
+<clipPath id="c7"><rect x="56" y="263" height="27" width="0"><animate attributeName="width" values="0;0;169;169;0" keyTimes="0;0.4750;0.5219;0.94;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="56" y="281" clip-path="url(#c7)"><tspan fill="#c084fc">    def </tspan><tspan fill="#67e8f9">now</tspan><tspan fill="#e2e8f0">(self):</tspan></text>
+<text class="ln" x="34" y="308" text-anchor="end" dx="12">9</text>
+<clipPath id="c8"><rect x="56" y="290" height="27" width="0"><animate attributeName="width" values="0;0;504;504;0" keyTimes="0;0.5375;0.5938;0.94;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="56" y="308" clip-path="url(#c8)"><tspan fill="#c084fc">        return </tspan><tspan fill="#86efac">&quot;making agents that don&#x27;t break in prod&quot;</tspan></text>
+<text class="ln" x="34" y="335" text-anchor="end" dx="12">10</text>
+<text class="ln" x="34" y="362" text-anchor="end" dx="12">11</text>
+<clipPath id="c10"><rect x="56" y="344" height="27" width="0"><animate attributeName="width" values="0;0;486;486;0" keyTimes="0;0.6625;0.7188;0.94;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="56" y="362" clip-path="url(#c10)"><tspan fill="#64748b"># </tspan><tspan fill="#64748b">$ python -c &#x27;from me import Aditya; Aditya().now()&#x27;</tspan></text>
+<text x="34" y="389" text-anchor="end" dx="12" class="ln">12</text>
+<clipPath id="cout"><rect x="56" y="371" height="27" width="0"><animate attributeName="width" values="0;0;402;402;0" keyTimes="0;0.7250;0.7812;0.94;1" dur="16s" repeatCount="indefinite"/></rect></clipPath><text x="56" y="389" clip-path="url(#cout)"><tspan fill="#22d3ee">&gt;&gt;&gt; </tspan><tspan fill="#86efac">"making agents that don&#39;t break in prod"</tspan></text><rect class="cur" y="375" width="9" height="18" fill="#22d3ee"><animate attributeName="x" values="94;94;458;458;94" keyTimes="0;0.7250;0.7812;0.94;1" dur="16s" repeatCount="indefinite"/></rect>
+</svg>
