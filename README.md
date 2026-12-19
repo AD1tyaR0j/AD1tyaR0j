@@ -20,9 +20,9 @@ I like figuring out why things feel the way they do. When I’m gaming, I catch 
 
 ```python
 class Aditya:
-    interests = ["applied AI", "automation", "motion design"]
-    hands_on = ["computer vision", "model training"]
-    exploring = ["cloud computing"]
+    focus = "Full-stack web development"
+    hands_on = ["Python", "MERN stack"]
+    learning = ["AI", "Machine learning", "UI/UX design"]
     off_screen = "probably getting coffee"
 
     def weekend(self, idea):
