@@ -1,5 +1,7 @@
 ![Aditya Raj — software developer, web applications and applied AI](./poster.gif)
 
+![I BUILD. I LEARN. I EVOLVE.](./motto.gif)
+
 <p align="center">
   <a href="https://www.linkedin.com/in/aditya-raj-852598218/"><img src="./linkedin.gif" alt="LinkedIn" width="62" /></a>
   <a href="https://leetcode.com/u/AdItyaR0j/"><img src="./leetcode.gif" alt="LeetCode" width="62" /></a>
