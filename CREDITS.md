@@ -9,3 +9,7 @@ The header, skyline and spaceship animation are original artwork. The two activi
 - [Cool GIFs for GitHub](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub) — animated accents
 - [GitHub Profile 3D Contrib](https://github.com/yoshi389111/github-profile-3d-contrib) — activity as a skyline
 - [GH Space Shooter](https://github.com/czl9707/gh-space-shooter) — activity as an arcade animation
+
+## Animated icons
+
+LinkedIn, Instagram, Python, JavaScript, React and Git are from [Anmol Baranwal’s Cool GIFs for GitHub](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub). The LeetCode and email animations were drawn for this profile.
