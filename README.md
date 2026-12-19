@@ -5,11 +5,11 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/aditya-raj-852598218/"><img src="./linkedin.gif" alt="LinkedIn" width="62" /></a>
   <a href="https://leetcode.com/u/AdItyaR0j/"><img src="./leetcode.gif" alt="LeetCode" width="62" /></a>
-  <a href="https://www.instagram.com/adityaraj.io/"><img src="./instagram.gif" alt="Instagram" width="62" /></a>
+  <a href="https://www.instagram.com/ad1tya_r0j/"><img src="./instagram.gif" alt="Instagram" width="62" /></a>
   <a href="mailto:raj2812aditya@gmail.com"><img src="./mail.gif" alt="Mail" width="62" /></a>
 </p>
 <p align="center">
-  <a href="https://www.linkedin.com/in/aditya-raj-852598218/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://leetcode.com/u/AdItyaR0j/">LeetCode</a> &nbsp; · &nbsp; <a href="https://www.instagram.com/adityaraj.io/">Instagram</a> &nbsp; · &nbsp; <a href="mailto:raj2812aditya@gmail.com">raj2812aditya@gmail.com</a>
+  <a href="https://www.linkedin.com/in/aditya-raj-852598218/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://leetcode.com/u/AdItyaR0j/">LeetCode</a> &nbsp; · &nbsp; <a href="https://www.instagram.com/ad1tya_r0j/">Instagram</a> &nbsp; · &nbsp; <a href="mailto:raj2812aditya@gmail.com">raj2812aditya@gmail.com</a>
 </p>
 
 ## Hey, I’m Aditya ☕
