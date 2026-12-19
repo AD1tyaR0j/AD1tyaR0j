@@ -107,11 +107,11 @@ I worked on training a YOLOv8 model to recognize assembly parts. I used OpenCV t
 
 ## My GitHub year
 
-<img src="./skyline.png" width="100%" alt="Contribution skyline from December 2025 through December 2026. Taller towers mark more active days." />
+<img src="./skyline.png" width="100%" alt="Contribution skyline for the past year. Taller towers mark more active days." />
 
-<img src="./patrol.gif" width="100%" alt="Commit Patrol. A ship clears one target for each of 34 active days." />
+<img src="./patrol.gif" width="100%" alt="Commit Patrol. A ship clears one target for each active day." />
 
-<sub>Public contribution snapshot · 19 December 2026 · [How the graphics were made](./CREDITS.md)</sub>
+<sub>Public contributions · Updated daily · [How the graphics were made](./CREDITS.md)</sub>
 
 
 > “The first version tells me what’s possible. Watching someone use it tells me what to fix.”
