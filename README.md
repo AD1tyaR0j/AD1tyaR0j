@@ -1,10 +1,13 @@
 ![Aditya Raj — Software developer building web applications and AI tools](./header.png)
 
 <p align="center">
-  <a href="mailto:raj2812aditya@gmail.com"><strong>Email me</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/aditya-raj-852598218/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="https://x.com/adityaraj_io">X</a> &nbsp; · &nbsp;
-  <a href="https://instagram.com/adityaraj.io">Instagram</a>
+  <a href="https://www.linkedin.com/in/aditya-raj-852598218/"><img src="./linkedin.png" width="104" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/AdItyaR0j/"><img src="./leetcode.png" width="104" alt="LeetCode" /></a>
+  <a href="https://www.instagram.com/adityaraj.io/"><img src="./instagram.png" width="104" alt="Instagram" /></a>
+  <a href="https://x.com/adityaraj_io"><img src="./x.png" width="52" alt="X" /></a>
+</p>
+<p align="center">
+  <a href="mailto:raj2812aditya@gmail.com"><strong>raj2812aditya@gmail.com</strong></a>
 </p>
 
 ## Hey, I’m Aditya ☕
