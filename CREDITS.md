@@ -12,4 +12,4 @@ The header, skyline and spaceship animation are original artwork. The two activi
 
 ## Animated icons
 
-LinkedIn, Instagram, Python, JavaScript, React and Git are from [Anmol Baranwal’s Cool GIFs for GitHub](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub). The LeetCode and email animations were drawn for this profile.
+LinkedIn and Instagram come from [Cool GIFs for GitHub](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub). LeetCode and email animations were drawn for this profile. The animated tech badges use [Simple Icons](https://simpleicons.org/) and a custom database symbol.

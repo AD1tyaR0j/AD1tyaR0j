@@ -31,22 +31,48 @@ class Aditya:
 
 > “My favorite part of a hackathon is the moment we stop explaining the idea and hand someone the keyboard.”
 
-## What I work with
+## Tech stack
 
-<p>
-  <img src="./python.gif" width="48" alt="Python" /> &nbsp;
-  <img src="./javascript.gif" width="48" alt="JavaScript" /> &nbsp;
-  <img src="./react.gif" width="48" alt="React" /> &nbsp;
-  <img src="./git.gif" width="48" alt="Git" /> &nbsp;
-</p>
-
-| Area | Tools |
-| :--- | :--- |
-| Languages | Python · JavaScript · TypeScript · C++ · SQL |
-| AI & computer vision | OpenCV · Ultralytics YOLOv8 · MediaPipe · PyTorch · NumPy |
-| Interfaces | React · Next.js · Tailwind CSS · Vite |
-| APIs & automation | FastAPI · Node.js · Express · GitHub Actions |
-| Design & 3D | Figma · Blender · Three.js |
+<table>
+  <tr><th align="right">Languages</th><td>
+    <img src="./stack/javascript.gif" alt="JavaScript" width="118" height="28" />
+    <img src="./stack/typescript.gif" alt="TypeScript" width="118" height="28" />
+    <img src="./stack/cplusplus.gif" alt="C++" width="63" height="28" />
+    <img src="./stack/python.gif" alt="Python" width="90" height="28" />
+    <img src="./stack/html5.gif" alt="HTML5" width="80" height="28" />
+    <img src="./stack/css.gif" alt="CSS" width="65" height="28" />
+  </td></tr>
+  <tr><th align="right">Frameworks</th><td>
+    <img src="./stack/react.gif" alt="React" width="82" height="28" />
+    <img src="./stack/nextdotjs.gif" alt="Next.js" width="91" height="28" />
+    <img src="./stack/nodedotjs.gif" alt="Node.js" width="94" height="28" />
+    <img src="./stack/express.gif" alt="Express" width="98" height="28" />
+    <img src="./stack/fastapi.gif" alt="FastAPI" width="92" height="28" />
+  </td></tr>
+  <tr><th align="right">Databases</th><td>
+    <img src="./stack/mysql.gif" alt="MySQL" width="82" height="28" />
+    <img src="./stack/sql.gif" alt="SQL" width="64" height="28" />
+  </td></tr>
+  <tr><th align="right">AI &amp; Vision</th><td>
+    <img src="./stack/opencv.gif" alt="OpenCV" width="91" height="28" />
+    <img src="./stack/ultralytics.gif" alt="YOLOv8" width="89" height="28" />
+    <img src="./stack/mediapipe.gif" alt="MediaPipe" width="108" height="28" />
+    <img src="./stack/pytorch.gif" alt="PyTorch" width="99" height="28" />
+    <img src="./stack/numpy.gif" alt="NumPy" width="84" height="28" />
+  </td></tr>
+  <tr><th align="right">Tools</th><td>
+    <img src="./stack/git.gif" alt="Git" width="60" height="28" />
+    <img src="./stack/github.gif" alt="GitHub" width="86" height="28" />
+    <img src="./stack/githubactions.gif" alt="Actions" width="95" height="28" />
+    <img src="./stack/vite.gif" alt="Vite" width="67" height="28" />
+    <img src="./stack/tailwindcss.gif" alt="Tailwind" width="100" height="28" />
+  </td></tr>
+  <tr><th align="right">Design &amp; 3D</th><td>
+    <img src="./stack/figma.gif" alt="Figma" width="78" height="28" />
+    <img src="./stack/blender.gif" alt="Blender" width="99" height="28" />
+    <img src="./stack/threedotjs.gif" alt="Three.js" width="100" height="28" />
+  </td></tr>
+</table>
 
 ## Three projects, three questions
 
