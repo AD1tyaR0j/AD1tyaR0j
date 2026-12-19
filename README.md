@@ -19,7 +19,8 @@ I like figuring out why things feel the way they do. When I’m gaming, I catch 
 ```python
 class Aditya:
     interests = ["applied AI", "automation", "motion design"]
-    exploring = ["cloud computing", "computer vision"]
+    hands_on = ["computer vision", "model training"]
+    exploring = ["cloud computing"]
     off_screen = "probably getting coffee"
 
     def weekend(self, idea):
@@ -40,6 +41,7 @@ class Aditya:
 | Area | Tools |
 | :--- | :--- |
 | Languages | Python · JavaScript · TypeScript · C++ · SQL |
+| AI & computer vision | OpenCV · Ultralytics YOLOv8 · MediaPipe · PyTorch · NumPy |
 | Interfaces | React · Next.js · Tailwind CSS · Vite |
 | APIs & automation | FastAPI · Node.js · Express · GitHub Actions |
 | Design & 3D | Figma · Blender · Three.js |
@@ -66,9 +68,9 @@ Scopelight turns scattered messages into a brief. It checks extracted details ag
 
 **Can a camera guide someone through spacecraft payload assembly?**
 
-On this team project, I worked on hand tracking, object detection and spoken guidance. I separated the hand tracker from the slower object detector so the overlay could keep up with the operator’s movements.
+I worked on training a YOLOv8 model to recognize assembly parts. I used OpenCV to capture training images and process live camera frames, and MediaPipe to track the operator’s hands. I also worked on spoken guidance so operators could follow instructions while keeping both hands on the assembly.
 
-[Explore Aethon-AI ↗](https://github.com/Yatharth-Saxena/Aethon-AI) &nbsp; · &nbsp; [My commits](https://github.com/Yatharth-Saxena/Aethon-AI/commits?author=AD1tyaR0j) &nbsp; · &nbsp; `MediaPipe` `YOLOv8`
+[Explore Aethon-AI ↗](https://github.com/Yatharth-Saxena/Aethon-AI) &nbsp; · &nbsp; [Training code](https://github.com/Yatharth-Saxena/Aethon-AI/blob/HEAD/scripts/train_detector.py) &nbsp; · &nbsp; [My commits](https://github.com/Yatharth-Saxena/Aethon-AI/commits?author=AD1tyaR0j)
 
 ## Milestones
 
