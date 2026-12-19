@@ -1,29 +1,36 @@
-Hey, I'm Aditya 👋
+![Aditya Raj — Software developer building web applications and AI tools](./header.png)
 
-# 💫 About Me:
-🤖I’m learning to build intelligent systems and practical software solutions.  <br>💭I enjoy exploring AI, automation, cloud technologies, and writing clean beginner-friendly code.  <br>🧑‍💻My focus is on improving daily, building real projects, and mastering the fundamentals of development.<br>
+<p align="center">
+  <a href="mailto:raj2812aditya@gmail.com"><strong>Email me</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/aditya-raj-852598218/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="https://x.com/adityaraj_io">X</a> &nbsp; · &nbsp;
+  <a href="https://instagram.com/adityaraj.io">Instagram</a>
+</p>
 
+## Hey, I’m Aditya ☕
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/ad1.io) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/adityaraj.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/aditya-raj-852598218) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/adityaraj_io) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:raj2812aditya@gmail.com) 
+**Can I pick up lunch before my next class?** That’s the question behind QuickBite. The interesting part for me is figuring out how a kitchen queue turns into a pickup time someone can plan around.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=AD1tyaR0j&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=AD1tyaR0j&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AD1tyaR0j&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I build web apps and AI tools, and I’m looking for **software development internships and junior roles**. Right now I’m going back through my projects to test the full user journey, from the first click to what happens when something goes wrong.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=AD1tyaR0j&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## Selected work
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+| Project | What it does |
+| :--- | :--- |
+| [**QuickBite**](https://github.com/AD1tyaR0j/QuickBite-v2) | Connects students and campus kitchens through a shared ordering system. Pickup estimates change with the kitchen’s workload. |
+| [**Scopelight**](https://github.com/AD1tyaR0j/scopelight) | Turns requests like “make the dashboard better” into a brief that a client and developer can review together. |
+| [**MarketAI**](https://github.com/AD1tyaR0j/MarketAI) | Helps sales teams draft campaigns, tailor pitches and decide which leads to follow up with first. |
+| [**Aethon AI**](https://github.com/Yatharth-Saxena/Aethon-AI) | A team project exploring AI-assisted mission control and spacecraft payload assembly. |
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=AD1tyaR0j&limit=5&theme=dark&combine_all_yearly_contributions=true)
+**Languages** &nbsp; Python · JavaScript · TypeScript · C++ · SQL  
+**Web & design** &nbsp; React · Next.js · Express · Figma · Blender
 
----
-[![](https://visitcount.itsvg.in/api?id=AD1tyaR0j&icon=0&color=0)](https://visitcount.itsvg.in)
+## My GitHub year in pixels
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![3D skyline of public GitHub activity, December 2025 through December 2026](./skyline.png)
+
+Each block represents a day. The taller the block, the more active the day. Below, a tiny ship clears the same 34 active days, one target at a time.
+
+![Commit Patrol — a pixel ship clears 34 targets on my GitHub contribution grid](./patrol.gif)
+
+<sub>Public contribution snapshot · 19 December 2026 · [How the graphics were made](./CREDITS.md)</sub>
