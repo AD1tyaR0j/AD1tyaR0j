@@ -105,13 +105,11 @@ I worked on training a YOLOv8 model to recognize assembly parts. I used OpenCV t
 - **89.5% field accuracy** on Scopelight’s [20 unseen, generated requests](https://github.com/AD1tyaR0j/scopelight#-datasets-and-accuracy). This measures how often the extracted fields matched the expected answers on that test set.
 - **25 Hz hand tracking** alongside **10 Hz object detection** in Aethon-AI. [View the change](https://github.com/Yatharth-Saxena/Aethon-AI/commit/b77f86c286cfa810ebf2639f08d329fc742411e6).
 
-## My GitHub year in pixels
+## My GitHub year
 
-![3D skyline of public GitHub activity, December 2025 through December 2026](./skyline.png)
+<img src="./skyline.png" width="100%" alt="Contribution skyline from December 2025 through December 2026. Taller towers mark more active days." />
 
-One year, two views. Each tower marks a day of activity. In the arcade version, every active day becomes a target.
-
-![Commit Patrol — a pixel ship clears 34 targets on my GitHub contribution grid](./patrol.gif)
+<img src="./patrol.gif" width="100%" alt="Commit Patrol. A ship clears one target for each of 34 active days." />
 
 <sub>Public contribution snapshot · 19 December 2026 · [How the graphics were made](./CREDITS.md)</sub>
 
